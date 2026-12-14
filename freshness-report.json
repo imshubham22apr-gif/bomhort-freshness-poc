@@ -1,0 +1,98 @@
+{
+  "mode": "synthetic-fixture",
+  "generated_at": "2026-12-14T07:17:57Z",
+  "metrics": {
+    "total_occurrences": 8,
+    "unique_packages": 7,
+    "source_requests": 4,
+    "cache_hits": 3,
+    "by_state": {
+      "current": 1,
+      "major_behind": 1,
+      "minor_behind": 1,
+      "no_record": 1,
+      "not_evaluated": 1,
+      "patch_behind": 1,
+      "unsupported": 1
+    },
+    "elapsed_ms": 3
+  },
+  "results": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.21"
+      },
+      "state": "current",
+      "latest_version": "4.17.21",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T07:17:57Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.20"
+      },
+      "state": "patch_behind",
+      "latest_version": "4.17.21",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T07:17:57Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "express",
+        "version": "4.18.0"
+      },
+      "state": "minor_behind",
+      "latest_version": "4.21.0",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T07:17:57Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "express",
+        "version": "3.21.2"
+      },
+      "state": "major_behind",
+      "latest_version": "4.21.0",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T07:17:57Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "unknown-internal-pkg",
+        "version": "1.0.0"
+      },
+      "state": "no_record",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T07:17:57Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "transient-error-pkg",
+        "version": "1.0.0"
+      },
+      "state": "not_evaluated",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T07:17:57Z",
+      "error": "http 503"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "bad-semver",
+        "version": "invalid"
+      },
+      "state": "unsupported",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T07:17:57Z",
+      "error": "unparseable or prerelease semver"
+    }
+  ]
+}
