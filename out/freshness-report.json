@@ -2,7 +2,7 @@
   "mode": "synthetic-fixture",
   "input_path": "testdata/synthetic-npm.cdx.json",
   "input_sha256": "7c4cfb1e9f470f63fdbda77b5876120bf9f31c315fbe997ddb1fc9f69531bec3",
-  "generated_at": "2026-12-14T12:41:54Z",
+  "generated_at": "2026-12-14T15:53:39Z",
   "metrics": {
     "total_bom_components": 8,
     "with_purl": 8,
@@ -26,7 +26,7 @@
     "not_evaluated_reasons": {
       "http 503": 1
     },
-    "elapsed_ms": 55
+    "elapsed_ms": 4
   },
   "results": [
     {
@@ -43,8 +43,8 @@
       "state": "current",
       "latest_version": "4.17.21",
       "source": "deps.dev",
-      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/lodash",
-      "fetched_at": "2026-12-14T12:41:54Z"
+      "source_url": "http://127.0.0.1:61166/v3/systems/npm/packages/lodash",
+      "fetched_at": "2026-12-14T15:53:39Z"
     },
     {
       "package": {
@@ -60,8 +60,8 @@
       "state": "patch_behind",
       "latest_version": "4.17.21",
       "source": "deps.dev",
-      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/lodash",
-      "fetched_at": "2026-12-14T12:41:54Z"
+      "source_url": "http://127.0.0.1:61166/v3/systems/npm/packages/lodash",
+      "fetched_at": "2026-12-14T15:53:39Z"
     },
     {
       "package": {
@@ -77,8 +77,8 @@
       "state": "minor_behind",
       "latest_version": "4.21.0",
       "source": "deps.dev",
-      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/express",
-      "fetched_at": "2026-12-14T12:41:54Z"
+      "source_url": "http://127.0.0.1:61166/v3/systems/npm/packages/express",
+      "fetched_at": "2026-12-14T15:53:39Z"
     },
     {
       "package": {
@@ -94,8 +94,8 @@
       "state": "major_behind",
       "latest_version": "4.21.0",
       "source": "deps.dev",
-      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/express",
-      "fetched_at": "2026-12-14T12:41:54Z"
+      "source_url": "http://127.0.0.1:61166/v3/systems/npm/packages/express",
+      "fetched_at": "2026-12-14T15:53:39Z"
     },
     {
       "package": {
@@ -111,8 +111,8 @@
       "state": "minor_behind",
       "latest_version": "7.26.0",
       "source": "deps.dev",
-      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/@babel%2Fcore",
-      "fetched_at": "2026-12-14T12:41:54Z"
+      "source_url": "http://127.0.0.1:61166/v3/systems/npm/packages/@babel%2Fcore",
+      "fetched_at": "2026-12-14T15:53:39Z"
     },
     {
       "package": {
@@ -127,8 +127,8 @@
       ],
       "state": "no_record",
       "source": "deps.dev",
-      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/unknown-internal-pkg",
-      "fetched_at": "2026-12-14T12:41:54Z"
+      "source_url": "http://127.0.0.1:61166/v3/systems/npm/packages/unknown-internal-pkg",
+      "fetched_at": "2026-12-14T15:53:39Z"
     },
     {
       "package": {
@@ -143,8 +143,8 @@
       ],
       "state": "not_evaluated",
       "source": "deps.dev",
-      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/transient-error-pkg",
-      "fetched_at": "2026-12-14T12:41:54Z",
+      "source_url": "http://127.0.0.1:61166/v3/systems/npm/packages/transient-error-pkg",
+      "fetched_at": "2026-12-14T15:53:39Z",
       "error": "http 503"
     },
     {
@@ -160,7 +160,7 @@
       ],
       "state": "unsupported",
       "source": "deps.dev",
-      "fetched_at": "2026-12-14T12:41:54Z",
+      "fetched_at": "2026-12-14T15:53:39Z",
       "error": "unparseable semver \"invalid\""
     }
   ]
