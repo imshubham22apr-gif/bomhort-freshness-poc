@@ -36,6 +36,8 @@ type CycloneDXSummary struct {
 }
 
 var supportedSpecVersions = map[string]bool{
+	"1.2": true,
+	"1.3": true,
 	"1.4": true,
 	"1.5": true,
 	"1.6": true,
@@ -62,7 +64,7 @@ func ParseCycloneDXFile(path string) (CycloneDXSummary, error) {
 		return CycloneDXSummary{}, fmt.Errorf("unsupported bomFormat %q (expected CycloneDX)", header.BOMFormat)
 	}
 	if !supportedSpecVersions[header.SpecVersion] {
-		return CycloneDXSummary{}, fmt.Errorf("unsupported CycloneDX specVersion %q (supported: 1.4, 1.5, 1.6, 1.7)", header.SpecVersion)
+		return CycloneDXSummary{}, fmt.Errorf("unsupported CycloneDX specVersion %q (supported: 1.2, 1.3, 1.4, 1.5, 1.6, 1.7)", header.SpecVersion)
 	}
 
 	bom := new(cdx.BOM)

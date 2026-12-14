@@ -120,8 +120,8 @@ func TestParseCycloneDXFileErrors(t *testing.T) {
 	}
 
 	oldSpec := filepath.Join(dir, "old.json")
-	_ = os.WriteFile(oldSpec, []byte(`{"bomFormat":"CycloneDX","specVersion":"1.2"}`), 0644)
+	_ = os.WriteFile(oldSpec, []byte(`{"bomFormat":"CycloneDX","specVersion":"1.1"}`), 0644)
 	if _, err := ParseCycloneDXFile(oldSpec); err == nil {
-		t.Fatal("expected error for unsupported specVersion 1.2")
+		t.Fatal("expected error for unsupported specVersion 1.1")
 	}
 }
