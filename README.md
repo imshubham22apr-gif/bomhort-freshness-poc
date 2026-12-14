@@ -61,3 +61,7 @@ To fetch a real Apache-2.0 CycloneDX npm SBOM (`juice-shop-14.5.1`), run:
   - Input: `testdata/synthetic-npm.cdx.json` (`CycloneDX/1.5`, SHA-256 `7c4cfb1e9f470f63fdbda77b5876120bf9f31c315fbe997ddb1fc9f69531bec3`)
   - Output: `out/freshness-report.json` (SHA-256 `07330B52AD6BB1A16A2EC9AFC4F22EF8D127B805E295FBC4A4F4C5559917D5CB`)
   - Summary: `BOMComponents=8 WithPURL=8 EligibleNPM=8 Excluded=0`, `Mode=synthetic-fixture Occurrences=8 UniqueVersions=8 UniqueQueried=5 Requests=7 Successful=4 Retries=2 CacheHits=2`, `States: map[current:1 major_behind:1 minor_behind:2 no_record:1 not_evaluated:1 patch_behind:1 unsupported:1] (CoverageDenominator=8)`
+- `go run ./cmd/freshness-harness -live -sbom testdata/real-npm-juice-shop.cdx.json -out out/real-live-report.json`: exit `0`
+  - Input: `testdata/real-npm-juice-shop.cdx.json` (`CycloneDX/1.2`, Apache-2.0 from `CycloneDX/bom-examples`, SHA-256 `f1c2f23c46450eaacf9e15df80d0992a2ae298ca431d29f79d712250f5f713be`)
+  - Output: `out/real-live-report.json`
+  - Summary: `BOMComponents=840 WithPURL=840 EligibleNPM=840 Excluded=0`, `Mode=live Occurrences=840 UniqueVersions=840 UniqueQueried=725 Requests=725 Successful=725 Retries=0 CacheHits=114 ElapsedMs=76000`, `States: map[current:211 major_behind:452 minor_behind:100 patch_behind:75 unsupported:2] (CoverageDenominator=840)`
