@@ -1,0 +1,63 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:00000000-0000-0000-0000-000000000509",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "synthetic-npm-demo-app",
+      "version": "0.1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodash@4.17.21"
+    },
+    {
+      "type": "library",
+      "name": "lodash",
+      "version": "4.17.20",
+      "purl": "pkg:npm/lodash@4.17.20"
+    },
+    {
+      "type": "library",
+      "name": "express",
+      "version": "4.18.0",
+      "purl": "pkg:npm/express@4.18.0"
+    },
+    {
+      "type": "library",
+      "name": "express",
+      "version": "3.21.2",
+      "purl": "pkg:npm/express@3.21.2"
+    },
+    {
+      "type": "library",
+      "name": "@babel/core",
+      "version": "7.24.0",
+      "purl": "pkg:npm/%40babel/core@7.24.0"
+    },
+    {
+      "type": "library",
+      "name": "unknown-internal-pkg",
+      "version": "1.0.0",
+      "purl": "pkg:npm/unknown-internal-pkg@1.0.0"
+    },
+    {
+      "type": "library",
+      "name": "transient-error-pkg",
+      "version": "1.0.0",
+      "purl": "pkg:npm/transient-error-pkg@1.0.0"
+    },
+    {
+      "type": "library",
+      "name": "bad-semver",
+      "version": "invalid",
+      "purl": "pkg:npm/bad-semver@invalid"
+    }
+  ]
+}

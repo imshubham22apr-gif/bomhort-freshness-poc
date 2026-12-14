@@ -1,20 +1,28 @@
 {
-  "description": "Manifest of SBOM inputs for BOMHort #509 freshness POC",
-  "synthetic_corpus": {
-    "label": "synthetic-fixture",
-    "occurrences": 8,
-    "unique_packages": 7,
-    "notes": "Synthetic npm package list used for deterministic httptest.Server coverage and deduplication testing."
+  "description": "Manifest of inputs for BOMHort #509 npm freshness POC",
+  "pinned_upstream": {
+    "repository": "https://github.com/seebom-labs/BOMHort",
+    "commit": "7a462313b2eae1bd28391aec178696d855f16c17"
   },
-  "real_sbom_fixtures": [
+  "synthetic_sboms": [
+    {
+      "label": "synthetic-npm-cdx",
+      "path": "testdata/synthetic-npm.cdx.json",
+      "format": "CycloneDX JSON 1.5",
+      "license": "Apache-2.0",
+      "notes": "Synthetic npm CycloneDX SBOM used for deterministic httptest.Server coverage and deduplication testing."
+    }
+  ],
+  "dependency_manifests": [
     {
       "name": "bomhort-ui-package-json",
       "path": "ui/package.json",
       "source": "seebom-labs/BOMHort (pinned ref 7a462313b2eae1bd28391aec178696d855f16c17)",
       "license": "Apache-2.0",
       "sha256": "9BF63AC58C5DDC6D8C3418FE48F3F6FAFA26EB63F5FB5576A317A07251E055B6",
-      "retrieved_at": "2026-12-14",
-      "status": "recorded"
+      "note": "Dependency manifest, not an SBOM."
     }
-  ]
+  ],
+  "real_sboms": [],
+  "real_sbom_coverage_status": "not yet measured"
 }

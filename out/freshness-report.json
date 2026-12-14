@@ -1,0 +1,167 @@
+{
+  "mode": "synthetic-fixture",
+  "input_path": "testdata/synthetic-npm.cdx.json",
+  "input_sha256": "7c4cfb1e9f470f63fdbda77b5876120bf9f31c315fbe997ddb1fc9f69531bec3",
+  "generated_at": "2026-12-14T12:41:54Z",
+  "metrics": {
+    "total_bom_components": 8,
+    "with_purl": 8,
+    "eligible_npm": 8,
+    "total_occurrences": 8,
+    "unique_packages_queried": 5,
+    "unique_packages": 8,
+    "source_requests": 7,
+    "successful_responses": 4,
+    "retries": 2,
+    "cache_hits": 2,
+    "by_state": {
+      "current": 1,
+      "major_behind": 1,
+      "minor_behind": 2,
+      "no_record": 1,
+      "not_evaluated": 1,
+      "patch_behind": 1,
+      "unsupported": 1
+    },
+    "not_evaluated_reasons": {
+      "http 503": 1
+    },
+    "elapsed_ms": 55
+  },
+  "results": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.21",
+        "location": "components[0]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[0]"
+      ],
+      "state": "current",
+      "latest_version": "4.17.21",
+      "source": "deps.dev",
+      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/lodash",
+      "fetched_at": "2026-12-14T12:41:54Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "lodash",
+        "version": "4.17.20",
+        "location": "components[1]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[1]"
+      ],
+      "state": "patch_behind",
+      "latest_version": "4.17.21",
+      "source": "deps.dev",
+      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/lodash",
+      "fetched_at": "2026-12-14T12:41:54Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "express",
+        "version": "4.18.0",
+        "location": "components[2]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[2]"
+      ],
+      "state": "minor_behind",
+      "latest_version": "4.21.0",
+      "source": "deps.dev",
+      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/express",
+      "fetched_at": "2026-12-14T12:41:54Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "express",
+        "version": "3.21.2",
+        "location": "components[3]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[3]"
+      ],
+      "state": "major_behind",
+      "latest_version": "4.21.0",
+      "source": "deps.dev",
+      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/express",
+      "fetched_at": "2026-12-14T12:41:54Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@babel/core",
+        "version": "7.24.0",
+        "location": "components[4]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[4]"
+      ],
+      "state": "minor_behind",
+      "latest_version": "7.26.0",
+      "source": "deps.dev",
+      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/@babel%2Fcore",
+      "fetched_at": "2026-12-14T12:41:54Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "unknown-internal-pkg",
+        "version": "1.0.0",
+        "location": "components[5]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[5]"
+      ],
+      "state": "no_record",
+      "source": "deps.dev",
+      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/unknown-internal-pkg",
+      "fetched_at": "2026-12-14T12:41:54Z"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "transient-error-pkg",
+        "version": "1.0.0",
+        "location": "components[6]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[6]"
+      ],
+      "state": "not_evaluated",
+      "source": "deps.dev",
+      "source_url": "http://127.0.0.1:55576/v3/systems/npm/packages/transient-error-pkg",
+      "fetched_at": "2026-12-14T12:41:54Z",
+      "error": "http 503"
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "bad-semver",
+        "version": "invalid",
+        "location": "components[7]"
+      },
+      "occurrence_count": 1,
+      "locations": [
+        "components[7]"
+      ],
+      "state": "unsupported",
+      "source": "deps.dev",
+      "fetched_at": "2026-12-14T12:41:54Z",
+      "error": "unparseable semver \"invalid\""
+    }
+  ]
+}
