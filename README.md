@@ -1,4 +1,4 @@
-# POC 2 — BOMHort Dependency Freshness Slice & Coverage Study (#509)
+ #BOMHort Dependency Freshness Slice & Coverage Study (#509)
 
 ## Purpose
 Demonstrate a bounded `#509` freshness signal (`current`, `patch_behind`, `minor_behind`, `major_behind`, `no_record`, `unsupported`, `not_evaluated`) for `npm` via `deps.dev`, with deterministic HTTP fixtures by default and opt-in `-live` mode.
